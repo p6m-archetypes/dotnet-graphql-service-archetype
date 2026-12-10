@@ -107,7 +107,7 @@ for _, v in ipairs(FULL_RESOURCES) do
     project = v.project, entity = "example", solution = "acme-platform",
     persistence = v.persistence, cache = "Redis", messaging = v.messaging,
     messaging_access = v.access, registry = "ghcr.io/acme",
-    answers = { object_storage = { "S3", "Azure Blob" } }, required = {},
+    answers = { object_storage = { "S3", "Azure Blob" } },
   }
   local P = s.id.ProjectName
   local project = p6m.render(s)
